@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://huju6p8eh2yj"]
+
+[ext_resource type="Texture2D" uid="uid://tc62o6lvsxtk" path="res://player/bullet.png" id="1_1y6ct"]
+[ext_resource type="Script" uid="uid://bs3qqj82ulqf7" path="res://player/bullet.gd" id="1_j40gx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j40gx"]
+
+[node name="Bullet" type="Area2D"]
+script = ExtResource("1_j40gx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_1y6ct")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_j40gx")
