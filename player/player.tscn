@@ -32,4 +32,4 @@ replication_config = SubResource("SceneReplicationConfig_rkbax")
 [node name="Muzzle" type="Marker2D" parent="."]
 position = Vector2(23, 10)
 script = ExtResource("3_g1dw6")
-bullet = ExtResource("4_yw30f")
+bullet_scene = ExtResource("4_yw30f")
