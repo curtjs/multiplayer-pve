@@ -6,7 +6,15 @@ If you'd like, you can follow the tutorial series on my YouTube channel.
 ## Part 3 | Multiplayer Player Movement
 Goes over how to synchronize player movement over the network.
 #### Video
-[https://www.youtube.com/watch?v=CS5qU7eOwb8](https://youtu.be/Z0a6CBpgp2g?si=cffkW5VtAI9P2SQU)
+[Click here to watch tutorial](https://youtu.be/Z0a6CBpgp2g?si=cffkW5VtAI9P2SQU)
 
 #### Source
 https://github.com/curtjs/multiplayer-pve/tree/e59eaad5fcce9202d0caa0a261bf1c4b2ee0895f
+
+## Part 4 | Waiting Lobby
+Goes over how to make a waiting lobby
+#### Video
+[Click here to watch tutorial](https://youtu.be/Z0a6CBpgp2g?si=cffkW5VtAI9P2SQU](https://www.youtube.com/watch?v=WiHjHQe8PGg)
+
+#### Source
+https://github.com/curtjs/multiplayer-pve/tree/e178df59729ce0b939f3ccbf783da6dc5918ee75
