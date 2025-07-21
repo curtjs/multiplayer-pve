@@ -14,7 +14,7 @@ https://github.com/curtjs/multiplayer-pve/tree/e59eaad5fcce9202d0caa0a261bf1c4b2
 ## Part 4 | Waiting Lobby
 Goes over how to make a waiting lobby
 #### Video
-[Click here to watch tutorial](https://youtu.be/Z0a6CBpgp2g?si=cffkW5VtAI9P2SQU](https://www.youtube.com/watch?v=WiHjHQe8PGg)
+[Click here to watch tutorial](https://www.youtube.com/watch?v=WiHjHQe8PGg)
 
 #### Source
 https://github.com/curtjs/multiplayer-pve/tree/e178df59729ce0b939f3ccbf783da6dc5918ee75
