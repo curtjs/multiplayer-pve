@@ -1,7 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://b5dd0cw40paj"]
+[gd_scene load_steps=7 format=3 uid="uid://b5dd0cw40paj"]
 
 [ext_resource type="Texture2D" uid="uid://bg4487yw62b2n" path="res://player/player.png" id="1_oul6g"]
 [ext_resource type="Script" uid="uid://bffovfth534uw" path="res://player/player.gd" id="1_rkbax"]
+[ext_resource type="Script" uid="uid://c1sp48b286ath" path="res://player/gun.gd" id="3_g1dw6"]
+[ext_resource type="PackedScene" uid="uid://230o62u4mds4" path="res://bullet/bullet_scene.tscn" id="4_yw30f"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_oul6g"]
 height = 44.0
@@ -26,3 +28,8 @@ shape = SubResource("CapsuleShape2D_oul6g")
 
 [node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="."]
 replication_config = SubResource("SceneReplicationConfig_rkbax")
+
+[node name="Gun" type="Marker2D" parent="."]
+position = Vector2(23, 10)
+script = ExtResource("3_g1dw6")
+bullet_scene = ExtResource("4_yw30f")

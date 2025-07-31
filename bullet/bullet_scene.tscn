@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://230o62u4mds4"]
+
+[ext_resource type="Texture2D" uid="uid://2dcp4xitm831" path="res://bullet/bullet_sprite.png" id="1_bq04f"]
+[ext_resource type="Script" uid="uid://csc26y6yc0og6" path="res://bullet/bullet_script.gd" id="1_mnyf2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mnyf2"]
+
+[node name="Bullet" type="Area2D"]
+script = ExtResource("1_mnyf2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_mnyf2")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_bq04f")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
