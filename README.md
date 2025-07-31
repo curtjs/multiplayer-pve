@@ -18,3 +18,11 @@ Goes over how to make a waiting lobby
 
 #### Source
 https://github.com/curtjs/multiplayer-pve/tree/e178df59729ce0b939f3ccbf783da6dc5918ee75
+
+## Part 5 | Shooting
+Goes over how to implement shooting
+#### Video
+[Click here to watch tutorial](https://www.youtube.com/watch?v=YK_Qf9Mkg50)
+
+#### Source
+https://github.com/curtjs/multiplayer-pve/tree/b03a4ae892633b743ea72362b10bd5276e0419b5
