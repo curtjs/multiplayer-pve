@@ -4,6 +4,7 @@ extends Node
 
 func _on_lobby_started_game() -> void:
 	_spawn_players()
+	world.start_wave()
 
 func _spawn_players() -> void:
 	world.spawn_player(1) # server's player

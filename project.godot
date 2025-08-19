@@ -15,9 +15,13 @@ run/main_scene="uid://u3r5ug0iar76"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://icon.svg"
 
-[display]
+[dotnet]
 
-window/stretch/mode="canvas_items"
+project/assembly_name="Multiplayer PVE Tutorial"
+
+[global_group]
+
+Players=""
 
 [input]
 

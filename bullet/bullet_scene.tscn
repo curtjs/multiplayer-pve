@@ -6,6 +6,8 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_mnyf2"]
 
 [node name="Bullet" type="Area2D"]
+collision_layer = 4
+collision_mask = 2
 script = ExtResource("1_mnyf2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
@@ -16,4 +18,5 @@ texture = ExtResource("1_bq04f")
 
 [node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
 
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

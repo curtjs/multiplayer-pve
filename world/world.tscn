@@ -1,8 +1,10 @@
-[gd_scene load_steps=6 format=4 uid="uid://dypg6ubg7j1ed"]
+[gd_scene load_steps=8 format=4 uid="uid://dypg6ubg7j1ed"]
 
 [ext_resource type="Texture2D" uid="uid://bec6vbimge2rg" path="res://world/tilesheet.png" id="1_6xmxd"]
 [ext_resource type="Script" uid="uid://dpddxfqie7wdn" path="res://world/world.gd" id="1_tcf2h"]
 [ext_resource type="PackedScene" uid="uid://b5dd0cw40paj" path="res://player/player.tscn" id="2_tcf2h"]
+[ext_resource type="Script" uid="uid://cp8md1mwoq13a" path="res://world/enemy_manager.gd" id="4_h5o24"]
+[ext_resource type="PackedScene" uid="uid://be56rijll53ts" path="res://enemy/enemy.tscn" id="5_mmdvd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tcf2h"]
 texture = ExtResource("1_6xmxd")
@@ -559,3 +561,23 @@ tile_set = SubResource("TileSet_g312j")
 [node name="PlayerSpawner" type="MultiplayerSpawner" parent="OnlineEntities"]
 _spawnable_scenes = PackedStringArray("uid://b5dd0cw40paj")
 spawn_path = NodePath("..")
+
+[node name="EnemyManager" type="Node" parent="."]
+script = ExtResource("4_h5o24")
+enemy_scene = ExtResource("5_mmdvd")
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="EnemyManager"]
+_spawnable_scenes = PackedStringArray("uid://be56rijll53ts")
+spawn_path = NodePath("..")
+
+[node name="EnemySpawnpoint" type="Marker2D" parent="EnemyManager" groups=["EnemySpawnpoint"]]
+position = Vector2(-117, -108)
+
+[node name="EnemySpawnpoint2" type="Marker2D" parent="EnemyManager" groups=["EnemySpawnpoint"]]
+position = Vector2(1288, -121)
+
+[node name="EnemySpawnpoint3" type="Marker2D" parent="EnemyManager" groups=["EnemySpawnpoint"]]
+position = Vector2(1312, 777)
+
+[node name="EnemySpawnpoint4" type="Marker2D" parent="EnemyManager" groups=["EnemySpawnpoint"]]
+position = Vector2(-117, 752)

@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://be56rijll53ts"]
+
+[ext_resource type="Texture2D" uid="uid://b35qck84m550g" path="res://enemy/enemy.png" id="1_2mvqj"]
+[ext_resource type="Script" uid="uid://dvicgt5knmkep" path="res://enemy/enemy.gd" id="1_ofsxj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ofsxj"]
+radius = 13.0
+height = 44.0
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_ofsxj"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+
+[node name="Enemy" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_ofsxj")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_2mvqj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_ofsxj")
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="."]
+replication_config = SubResource("SceneReplicationConfig_ofsxj")
